@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>خدمات تنظيف واجهات متميزة | مؤسسة صدى الألوان للمقاولات</title>
+  <meta name="description" content="خدمات احترافية لتنظيف الواجهات الزجاجية والمباني بجودة عالية وتقنيات حديثة في المملكة العربية السعودية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- مشاركة اجتماعية -->
+  <meta property="og:title" content="مؤسسة صدى الألوان للمقاولات" />
+  <meta property="og:description" content="تنظيف واجهات زجاجية وصيانة بأعلى معايير الجودة." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://projectnaj.github.io/my-site/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1628744404730-5e143358539b?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data بسيط -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "مؤسسة صدى الألوان للمقاولات",
+    "image": "https://images.unsplash.com/photo-1628744404730-5e143358539b?auto=format&fit=crop&w=1200&q=80",
+    "url": "https://projectnaj.github.io/my-site/",
+    "telephone": "+966553011504",
+    "address": {"@type":"PostalAddress","addressCountry":"SA","addressLocality":"الرياض"},
+    "areaServed": "المملكة العربية السعودية"
+  }
+  </script>
+
+  <style>
+    :root{
+      --primary:#0088ff;
+      --primary-600:#2f88d6;
+      --dark:#2c2f34;
+      --muted:#778;
+      --bg:#fff;
+      --section:60px;
+      --radius:14px;
+      --shadow:0 10px 25px rgba(0,0,0,.08);
+      --t:all .25s ease;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:'Tajawal',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#333;background:#fff;line-height:1.7}
+
+    img,video{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none;transition:var(--t)}
+    .container{max-width:1200px;margin-inline:auto;padding-inline:16px}
+
+    /* Top bar */
+    .topbar{background:var(--dark);color:#fff;font-size:.9rem}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:8px}
+    .topbar a:hover{color:var(--primary)}
+
+    /* Header */
+    header{position:sticky;top:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding-block:14px;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand img{height:48px}
+    .menu{display:flex;gap:22px;align-items:center}
+    .menu a{padding-block:6px;position:relative;font-weight:500}
+    .menu a.active,.menu a:hover{color:var(--primary)}
+    .menu a.active::after,.menu a:hover::after{content:"";position:absolute;inset-inline:0;bottom:-6px;height:2px;background:var(--primary)}
+    .toggle{display:none;border:0;background:#f4f6f8;width:42px;height:42px;border-radius:10px;cursor:pointer}
+    .toggle i{font-size:18px}
+
+    /* Mobile menu */
+    @media (max-width: 992px){
+      .menu{position:fixed;inset-block:0;inset-inline:auto 0;right:-320px;width:280px;background:#fff;box-shadow:var(--shadow);
+            flex-direction:column;align-items:stretch;padding:90px 16px 24px;gap:0;transition:var(--t);z-index:60}
+      .menu.open{right:0}
+      .menu a{padding:14px;border-bottom:1px solid #f0f0f0}
+      .toggle{display:inline-grid;place-items:center}
+    }
+
+    /* Buttons */
+    .btn{display:inline-block;background:var(--primary);color:#fff;padding:12px 22px;border-radius:10px;font-weight:600;box-shadow:0 6px 18px rgba(0,136,255,.25)}
+    .btn:hover{background:var(--primary-600);transform:translateY(-2px)}
+    .btn.outline{background:transparent;color:var(--primary);border:2px solid var(--primary);box-shadow:none}
+    .btn.outline:hover{background:var(--primary);color:#fff}
+
+    /* Hero */
+    .hero{position:relative;background:linear-gradient(#00000070,#00000070),
+           url('https://images.unsplash.com/photo-1628744404730-5e143358539b?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+          color:#fff;text-align:center}
+    .hero .inner{padding:110px 0}
+    .hero h1{font-size:clamp(26px,4vw,42px);margin:0 0 12px}
+    .hero p{font-size:clamp(14px,2.1vw,18px);opacity:.95;margin:0 0 22px}
+    .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+    /* Sections */
+    section{padding-block:var(--section)}
+    .title{text-align:center;margin:0 0 36px}
+    .title h2{font-size:clamp(22px,3vw,32px);color:var(--dark);margin:0 0 10px}
+    .title .bar{width:80px;height:3px;background:var(--primary);margin:10px auto 0;border-radius:99px}
+
+    /* Services */
+    .grid{display:grid;gap:22px}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media (max-width: 992px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width: 640px){.grid-3{grid-template-columns:1fr}}
+    .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .card .thumb{aspect-ratio:16/9;overflow:hidden}
+    .card .thumb img{width:100%;height:100%;object-fit:cover;transition:var(--t)}
+    .card:hover .thumb img{transform:scale(1.05)}
+    .card .body{padding:16px 16px 18px}
+    .card h3{margin:0 0 8px;color:var(--dark);font-size:1.1rem}
+    .muted{color:var(--muted)}
+
+    /* Why us */
+    .muted-bg{background:#f7f9fc}
+    .feature{text-align:center;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px}
+    .feature i{font-size:30px;color:var(--primary);margin-bottom:10px}
+
+    /* Projects */
+    .project{position:relative;border-radius:var(--radius);overflow:hidden}
+    .project img{width:100%;height:240px;object-fit:cover;display:block;transition:var(--t)}
+    .project .overlay{position:absolute;inset:0;background:linear-gradient(transparent, rgba(0,136,255,.85));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;color:#fff;padding:18px;opacity:0;transition:var(--t)}
+    .project:hover img{transform:scale(1.05)}
+    .project:hover .overlay{opacity:1}
+
+    /* Contact */
+    .contact-grid{display:grid;gap:26px;grid-template-columns:1.1fr .9fr}
+    @media (max-width: 900px){.contact-grid{grid-template-columns:1fr}}
+    .info .row{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+    .info .row i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:var(--shadow);color:var(--primary)}
+    .form{background:#fff;padding:22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .form .group{margin-bottom:14px}
+    .form label{display:block;margin-bottom:6px;font-weight:600}
+    .form input,.form textarea{width:100%;border:1px solid #e6e6e6;border-radius:10px;padding:12px 14px;font-family:inherit}
+    .form input:focus,.form textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px #0088ff20}
+    .form textarea{min-height:120px;resize:vertical}
+
+    /* Footer */
+    footer{background:var(--dark);color:#c9ced6}
+    .foot{display:grid;gap:26px;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:36px}
+    @media (max-width: 992px){.foot{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width: 560px){.foot{grid-template-columns:1fr}}
+    footer h3{color:#fff;margin:0 0 14px;font-size:1.05rem}
+    footer a{color:#c9ced6}
+    .foot .social a{font-size:20px;margin-inline:8px}
+    .copy{border-top:1px solid #3c4046;text-align:center;padding:16px;color:#9aa1ab}
+
+    /* Floating contact */
+    .float{position:fixed;bottom:18px;right:18px;display:flex;flex-direction:column;gap:10px;z-index:70}
+    .float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 20px rgba(0,0,0,.25)}
+    .float .call{background:#2ecc71}
+    .float .wa{background:#25d366}
+  </style>
+</head>
+<body>
+
+  <!-- شريط علوي -->
+  <div class="topbar">
+    <div class="container wrap">
+      <div class="contact-mini">
+        <a href="tel:+966553011504"><i class="fa-solid fa-phone"></i> 0553011504</a> |
+        <a href="mailto:info@sadaacoo.com"><i class="fa-solid fa-envelope"></i> info@sadaacoo.com</a>
+      </div>
+      <div class="social-mini">
+        <a href="https://www.facebook.com/Glass.cleanin/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/sadaacco" target="_blank" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/ios_cd/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/966553011504" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- الهيدر -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html" aria-label="الصفحة الرئيسية">
+        <img src="https://www.sadaacoo.com/wp-content/uploads/2024/08/‎⁨الشعار⁩.png" alt="صدى الألوان">
+        <strong>صدى الألوان</strong>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="./index.html">الرئيسية</a>
+        <a href="./من-نحن.html">من نحن</a>
+        <a href="./خدماتنا.html">خدماتنا</a>
+        <a href="./خدمات-الواجهات.html">خدمات الواجهات</a>
+        <a href="./الخدمات-المنزلية.html">الخدمات المنزلية</a>
+        <a href="./المدونة.html">المدونة</a>
+        <a href="./الصيانة.html">الصيانة</a>
+        <a href="./اتصل-بنا.html" class="btn" style="margin-top:6px">اتصل بنا</a>
+      </nav>
+
+      <button class="toggle" id="toggle" aria-label="فتح/إغلاق القائمة" aria-controls="menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- هيرو -->
+  <section class="hero">
+    <div class="container inner">
+      <h1>مؤسسة صدى الألوان للمقاولات</h1>
+      <p>نقدم حلول تنظيف الواجهات الزجاجية وصيانة المباني بأحدث التقنيات وبفريق محترف لضمان نتائج استثنائية.</p>
+      <div class="actions">
+        <a class="btn" href="./اتصل-بنا.html">اطلب خدمتك الآن</a>
+        <a class="btn outline" href="./خدماتنا.html">استكشف خدماتنا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- خدمات -->
+  <section>
+    <div class="container">
+      <div class="title">
+        <h2>خدماتنا المتخصصة</h2>
+        <p class="muted">مجموعة متكاملة من حلول التنظيف والصيانة</p>
+        <div class="bar"></div>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/شركة-تنظيف-واجهات-زجاج-بالرياض-6-780x470.jpeg" alt="تنظيف الواجهات الزجاجية">
+          </div>
+          <div class="body">
+            <h3>تنظيف الواجهات الزجاجية</h3>
+            <p class="muted">تنظيف و تلميع احترافي لواجهات المباني باستخدام معدات آمنة وتقنيات معتمدة.</p>
+            <a class="btn outline" href="./خدمات-الواجهات.html">المزيد</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/تنزيل-1-1.jpg" alt="جلي البلاط والرخام">
+          </div>
+          <div class="body">
+            <h3>جلي بلاط ورخام</h3>
+            <p class="muted">استعادة اللمعان الأصلي للأرضيات والرخام بتقنيات تجليخ وتلميع حديثة.</p>
+            <a class="btn outline" href="./الخدمات-المنزلية.html">المزيد</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/شركة-تنظيف-مسابح-الرياض.jpeg" alt="تنظيف وصيانة المسابح">
+          </div>
+          <div class="body">
+            <h3>تنظيف وصيانة المسابح</h3>
+            <p class="muted">تنظيف وتعقيم شامل مع صيانة دورية للحفاظ على جودة المياه وسلامتها.</p>
+            <a class="btn outline" href="./الخدمات-المنزلية.html">المزيد</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- لماذا نحن -->
+  <section class="muted-bg">
+    <div class="container">
+      <div class="title">
+        <h2>لماذا تختارنا؟</h2>
+        <p class="muted">مزايا تنافسية نضمن بها رضاك</p>
+        <div class="bar"></div>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="feature">
+          <i class="fa-solid fa-award"></i>
+          <h3>جودة عالية</h3>
+          <p class="muted">التزام صارم بالمعايير العالمية في كل مشروع.</p>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-users"></i>
+          <h3>فريق محترف</h3>
+          <p class="muted">كوادر مدربة وخبرة تنفيذية طويلة.</p>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>تقنيات حديثة</h3>
+          <p class="muted">معدات آمنة ومواد معتمدة صديقة للبيئة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- أعمالنا -->
+  <section>
+    <div class="container">
+      <div class="title">
+        <h2>نماذج من أعمالنا</h2>
+        <p class="muted">لقطات من مشاريع قمنا بتنفيذها</p>
+        <div class="bar"></div>
+      </div>
+
+      <div class="grid grid-3">
+        <figure class="project">
+          <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/شركة-تنظيف-واجهات-زجاج-بالرياض-4-780x470.jpeg" alt="مشروع تنظيف واجهات">
+          <figcaption class="overlay">
+            <strong>تنظيف واجهات زجاجية</strong>
+            <a class="btn outline" href="./خدمات-الواجهات.html">عرض التفاصيل</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project">
+          <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/شركة-تنظيف-واجهات-زجاج-بالرياض-10-780x470.jpeg" alt="مشروع تنظيف واجهات بحائل">
+          <figcaption class="overlay">
+            <strong>تنظيف واجهات بحائل</strong>
+            <a class="btn outline" href="./خدمات-الواجهات.html">عرض التفاصيل</a>
+          </figcaption>
+        </figure>
+
+        <figure class="project">
+          <img loading="lazy" src="https://www.sadaacoo.com/wp-content/uploads/2024/08/IMG_5509-780x450.webp" alt="مشروع تنظيف شامل">
+          <figcaption class="overlay">
+            <strong>تنظيف شامل</strong>
+            <a class="btn outline" href="./الخدمات-المنزلية.html">عرض التفاصيل</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- اتصل بنا -->
+  <section class="muted-bg" id="contact">
+    <div class="container">
+      <div class="title">
+        <h2>اتصل بنا</h2>
+        <p class="muted">نخدمك في جميع مدن المملكة</p>
+        <div class="bar"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="info">
+          <div class="row"><i class="fa-solid fa-location-dot"></i><div><h4>العنوان</h4><div>الرياض — المملكة العربية السعودية</div></div></div>
+          <div class="row"><i class="fa-solid fa-phone"></i><div><h4>الهاتف</h4><div><a href="tel:+966553011504">0553011504</a> — <a href="tel:+966532876509">0532876509</a></div></div></div>
+          <div class="row"><i class="fa-solid fa-envelope"></i><div><h4>البريد</h4><div><a href="mailto:info@sadaacoo.com">info@sadaacoo.com</a></div></div></div>
+          <div class="row"><i class="fa-solid fa-clock"></i><div><h4>أوقات العمل</h4><div>السبت–الخميس: 8ص–10م</div></div></div>
+        </div>
+
+        <form class="form" onsubmit="event.preventDefault(); alert('شكرًا لتواصلك ❤️');">
+          <div class="group">
+            <label for="name">الاسم الكامل</label>
+            <input id="name" required>
+          </div>
+          <div class="group">
+            <label for="phone">رقم الهاتف</label>
+            <input id="phone" type="tel" required>
+          </div>
+          <div class="group">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" type="email" placeholder="اختياري">
+          </div>
+          <div class="group">
+            <label for="message">الرسالة</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <button class="btn" type="submit">إرسال الرسالة</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <h3>مؤسسة صدى الألوان</h3>
+        <p>نوفّر حلول تنظيف وصيانة متقدمة لواجهات الزجاج والمباني مع ضمان الجودة والالتزام بالمواعيد.</p>
+        <div class="social" style="margin-top:10px">
+          <a href="https://www.facebook.com/Glass.cleanin/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://x.com/sadaacco" target="_blank" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.instagram.com/ios_cd/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/966553011504" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>خدماتنا</h3>
+        <ul class="muted" style="padding:0;list-style:none">
+          <li><a href="./خدمات-الواجهات.html">تنظيف الواجهات الزجاجية</a></li>
+          <li><a href="./الخدمات-المنزلية.html">الخدمات المنزلية</a></li>
+          <li><a href="./الصيانة.html">خدمات الصيانة</a></li>
+          <li><a href="./خدماتنا.html">تنظيف المسابح</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>روابط</h3>
+        <ul style="padding:0;list-style:none">
+          <li><a href="./index.html">الرئيسية</a></li>
+          <li><a href="./من-نحن.html">من نحن</a></li>
+          <li><a href="./المدونة.html">المدونة</a></li>
+          <li><a href="./اتصل-بنا.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>تواصل مباشر</h3>
+        <p class="muted"><i class="fa-solid fa-phone"></i> <a href="tel:+966553011504">0553011504</a></p>
+        <p class="muted"><i class="fa-solid fa-envelope"></i> <a href="mailto:info@sadaacoo.com">info@sadaacoo.com</a></p>
+        <p class="muted"><i class="fa-solid fa-location-dot"></i> الرياض، السعودية</p>
+      </div>
+    </div>
+    <div class="copy">&copy; 2024 مؤسسة صدى الألوان للمقاولات — جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <!-- أزرار عائمة -->
+  <div class="float" aria-label="تواصل سريع">
+    <a class="call" href="tel:+966553011504" aria-label="اتصال"><i class="fa-solid fa-phone"></i></a>
+    <a class="wa" href="https://wa.me/966553011504" target="_blank" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <!-- JS خفيف للقائمة وتحديد الرابط النشط -->
+  <script>
+    const toggle = document.getElementById('toggle');
+    const menu = document.getElementById('menu');
+
+    toggle?.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.innerHTML = '<i class="fa-solid ' + (open ? 'fa-xmark' : 'fa-bars') + '"></i>';
+    });
+
+    // إغلاق القائمة عند الضغط خارجها (موبايل)
+    document.addEventListener('click', (e) => {
+      if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      }
+    });
+
+    // تمييز الرابط النشط
+    const current = decodeURIComponent(location.pathname.split('/').pop() || 'index.html');
+    document.querySelectorAll('.menu a').forEach(a=>{
+      const href = a.getAttribute('href');
+      if (href === current || (current==='' && href==='index.html')) a.classList.add('active');
+    });
+  </script>
+</body>
+</html>
